@@ -14,7 +14,7 @@ it("renders the task name input", () => {
                 name=""
                 description=""
                 deadline=""
-                deadlineTime=""
+                deadline_time=""
                 priority="Low"
                 error=""
                 setName={vi.fn()}
@@ -98,7 +98,7 @@ describe("TaskItem", () => {
             name: "Learn React",
             description: "Study RTL",
             deadline: "08/10/2026",
-            deadlineTime: "10:00 PM",
+            deadline_time: "10:00 PM",
             priority: "High",
             status: "In Progress",
             completed: false,
@@ -107,8 +107,8 @@ describe("TaskItem", () => {
         render(
             <TaskItem
                 task={task}
-                selectedTaskID={null}
-                setSelectedTaskID={vi.fn()}
+                // selectedTaskID={null}
+                // setSelectedTaskID={vi.fn()}
                 handleFinishTask={completeTask}
                 handleDeleteTask={vi.fn()}
             />

@@ -77,7 +77,7 @@ export default function TaskDetails({task}:{task: Task | null}){
               return prevTasks.map(task => {
                   const newStatus = calculateStatus(
                   task.deadline,
-                  task.deadlineTime
+                  task.deadline_time
                   );
   
                   if (newStatus !== task.status) {
@@ -137,7 +137,7 @@ export default function TaskDetails({task}:{task: Task | null}){
                 </div>
                 <div className="detail">
                   <p><strong>Deadline:</strong> </p>
-                  <p>{task.deadline} {task.deadlineTime} {task.deadlineTime.slice(0,3)}</p>
+                  <p>{task.deadline} {task.deadline_time} {task.deadline_time.slice(0,3)}</p>
                 </div>
                 <div className="detail">
                   <p><strong>Priority:</strong> </p>

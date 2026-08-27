@@ -1,12 +1,12 @@
 import type { Task } from "../Types/Types";
 
 export default function AddTaskForm(
-    {handleAddTask, name, description, deadline, deadlineTime, priority, error, setName, setDescription, setDeadline, setDeadlineTime, setPriority}:{
+    {handleAddTask, name, description, deadline, deadline_time, priority, error, setName, setDescription, setDeadline, setDeadlineTime, setPriority}:{
         handleAddTask: () => void;
         name: string;
         description: string;
         deadline: string;
-        deadlineTime: string;
+        deadline_time: string;
         priority: Task['priority'];
         error: string;
         setName: (name: string) => void;
@@ -50,7 +50,7 @@ export default function AddTaskForm(
                 <input
                     type="text"
                     pattern="(\d{2}:\d{2}|\d{1}:\d{2})\s*(AM|PM)"
-                    value={deadlineTime}
+                    value={deadline_time}
                     onChange={(e) => setDeadlineTime(e.target.value)}
                     placeholder="(HH:MM AM/PM)"
                 />

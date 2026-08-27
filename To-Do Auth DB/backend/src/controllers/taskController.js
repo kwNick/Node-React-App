@@ -47,7 +47,7 @@ async function updateTask(req, res) {
 
 async function deleteTask(req, res) {
   try {
-    console.log(req.user.id);
+    // console.log(req.user.id);
     if (!(await s.deleteTask(req.user.id, req.params.id)))
       return res.status(404).json({ message: "Task not found." });
 

@@ -1,6 +1,6 @@
 import type { Task } from "../Types/Types";
 
-const API_URL = "http://localhost:3000";
+const API_URL = import.meta.env.VITE_NODE_API_URL;
 
 const authHeaders = () => {
   const token = localStorage.getItem("token");

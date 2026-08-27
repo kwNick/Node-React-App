@@ -37,7 +37,7 @@ async function start() {
       fs.readFileSync(path.join(__dirname, "..", "schema.sql"), "utf8"),
     );
 
-    app.listen(PORT, () =>
+    app.listen(PORT, "0.0.0.0", () =>
       console.log(`Todo API running on http://localhost:${PORT}`),
     );
   } catch (e) {

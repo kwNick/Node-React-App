@@ -1,4 +1,4 @@
-const API_URL = "http://localhost:3000";
+const API_URL = import.meta.env.VITE_NODE_API_URL;
 
 export const register = async (name: string, password: string) => {
   const response = await fetch(`${API_URL}/auth/register`, {
